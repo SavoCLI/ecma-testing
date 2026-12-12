@@ -1,0 +1,28 @@
+{
+  "name": "ecma-testing",
+  "version": "0.1.0",
+  "description": "Testing JavaScript/TypeScript properly: test strategy across unit/component/integration/e2e, Vitest vs Jest vs node:test, module mocking in ESM, fake timers and async determinism, Testing Library query discipline, MSW API integration, Testcontainers Node fixtures, Playwright vs Cypress, visual regression, OpenAPI/Pact contract testing, fast-check property tests, Stryker mutation testing, coverage gates, flaky/parallel/sharded CI, accessibility testing, benchmark and bundle budgets, and debugging failing tests.",
+  "tags": [
+    "ecmascript",
+    "ecma",
+    "javascript",
+    "typescript",
+    "testing",
+    "ecma-testing",
+    "vitest",
+    "jest",
+    "node-test",
+    "unit-tests",
+    "integration-tests",
+    "playwright",
+    "cypress",
+    "msw",
+    "testcontainers",
+    "fast-check",
+    "mutation-testing",
+    "coverage",
+    "accessibility",
+    "contract-testing"
+  ],
+  "entrypoint": "SKILL.md"
+}
